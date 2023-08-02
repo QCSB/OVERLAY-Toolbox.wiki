@@ -1,10 +1,7 @@
-work-in-progress
-
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
                 "http://www.w3.org/TR/REC-html40/loose.dtd">
 <html>
 <head>
-  <title>Description of pcModel</title>
   <meta name="keywords" content="pcModel">
   <meta name="description" content="(MAIN) A function that produce a proteomically constrainted m-model from">
   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
